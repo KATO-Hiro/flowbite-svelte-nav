@@ -1,0 +1,17 @@
+@import 'tailwindcss';
+@plugin 'flowbite/plugin';
+@plugin '@tailwindcss/forms';
+@custom-variant dark (&:where(.dark, .dark *));
+
+@source '../../node_modules/flowbite-svelte/dist';
+
+body {
+	font-family: Roboto, 'Noto Sans JP', sans-serif;
+	font-optical-sizing: auto;
+	font-weight: 400;
+	font-style: normal;
+}
+
+#root {
+	@apply w-full max-w-7xl;
+}
